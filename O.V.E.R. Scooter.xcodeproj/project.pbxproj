@@ -6,14 +6,83 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		34B1B2A230CE84BA006B04F2 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 34B1B2A130CE84BA006B04F2 /* WidgetKit.framework */; };
+		34B1B2A430CE84BA006B04F2 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 34B1B2A330CE84BA006B04F2 /* SwiftUI.framework */; };
+		34B1B2B530CE84BF006B04F2 /* OVER Scooter LiveExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 34B1B29F30CE84B9006B04F2 /* OVER Scooter LiveExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		34B1B2B330CE84BF006B04F2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 34B1B13C30CC476D006B04F2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 34B1B29E30CE84B9006B04F2;
+			remoteInfo = "OVER Scooter LiveExtension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		34B1B2BA30CE84BF006B04F2 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				34B1B2B530CE84BF006B04F2 /* OVER Scooter LiveExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		34B1B14430CC476E006B04F2 /* O.V.E.R. Scooter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "O.V.E.R. Scooter.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		34B1B29F30CE84B9006B04F2 /* OVER Scooter LiveExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "OVER Scooter LiveExtension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		34B1B2A130CE84BA006B04F2 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		34B1B2A330CE84BA006B04F2 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		34B1B2B630CE84BF006B04F2 /* Exceptions for "OVER Scooter Live" folder in "OVER Scooter LiveExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 34B1B29E30CE84B9006B04F2 /* OVER Scooter LiveExtension */;
+		};
+		854E6FD80915CF7EF62AA411 /* Exceptions for "OVER Scooter Live" folder in "O.V.E.R. Scooter" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				ActiviteTrottinette.swift,
+			);
+			target = 34B1B14330CC476E006B04F2 /* O.V.E.R. Scooter */;
+		};
+		C185F1A2FB9AA990E6B76D4D /* Exceptions for "O.V.E.R. Scooter" folder in "O.V.E.R. Scooter" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 34B1B14330CC476E006B04F2 /* O.V.E.R. Scooter */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		34B1B14630CC476E006B04F2 /* O.V.E.R. Scooter */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				C185F1A2FB9AA990E6B76D4D /* Exceptions for "O.V.E.R. Scooter" folder in "O.V.E.R. Scooter" target */,
+			);
 			path = "O.V.E.R. Scooter";
+			sourceTree = "<group>";
+		};
+		34B1B2A530CE84BA006B04F2 /* OVER Scooter Live */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				854E6FD80915CF7EF62AA411 /* Exceptions for "OVER Scooter Live" folder in "O.V.E.R. Scooter" target */,
+				34B1B2B630CE84BF006B04F2 /* Exceptions for "OVER Scooter Live" folder in "OVER Scooter LiveExtension" target */,
+			);
+			path = "OVER Scooter Live";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,6 +95,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		34B1B29C30CE84B9006B04F2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				34B1B2A430CE84BA006B04F2 /* SwiftUI.framework in Frameworks */,
+				34B1B2A230CE84BA006B04F2 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -33,6 +111,8 @@
 			isa = PBXGroup;
 			children = (
 				34B1B14630CC476E006B04F2 /* O.V.E.R. Scooter */,
+				34B1B2A530CE84BA006B04F2 /* OVER Scooter Live */,
+				34B1B2A030CE84B9006B04F2 /* Frameworks */,
 				34B1B14530CC476E006B04F2 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +121,18 @@
 			isa = PBXGroup;
 			children = (
 				34B1B14430CC476E006B04F2 /* O.V.E.R. Scooter.app */,
+				34B1B29F30CE84B9006B04F2 /* OVER Scooter LiveExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		34B1B2A030CE84B9006B04F2 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				34B1B2A130CE84BA006B04F2 /* WidgetKit.framework */,
+				34B1B2A330CE84BA006B04F2 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,10 +145,12 @@
 				34B1B14030CC476E006B04F2 /* Sources */,
 				34B1B14130CC476E006B04F2 /* Frameworks */,
 				34B1B14230CC476E006B04F2 /* Resources */,
+				34B1B2BA30CE84BF006B04F2 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				34B1B2B430CE84BF006B04F2 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				34B1B14630CC476E006B04F2 /* O.V.E.R. Scooter */,
@@ -69,6 +161,28 @@
 			productName = "O.V.E.R. Scooter";
 			productReference = 34B1B14430CC476E006B04F2 /* O.V.E.R. Scooter.app */;
 			productType = "com.apple.product-type.application";
+		};
+		34B1B29E30CE84B9006B04F2 /* OVER Scooter LiveExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 34B1B2B730CE84BF006B04F2 /* Build configuration list for PBXNativeTarget "OVER Scooter LiveExtension" */;
+			buildPhases = (
+				34B1B29B30CE84B9006B04F2 /* Sources */,
+				34B1B29C30CE84B9006B04F2 /* Frameworks */,
+				34B1B29D30CE84B9006B04F2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				34B1B2A530CE84BA006B04F2 /* OVER Scooter Live */,
+			);
+			name = "OVER Scooter LiveExtension";
+			packageProductDependencies = (
+			);
+			productName = "OVER Scooter LiveExtension";
+			productReference = 34B1B29F30CE84B9006B04F2 /* OVER Scooter LiveExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -83,13 +197,16 @@
 					34B1B14330CC476E006B04F2 = {
 						CreatedOnToolsVersion = 26.3;
 					};
+					34B1B29E30CE84B9006B04F2 = {
+						CreatedOnToolsVersion = 26.3;
+					};
 				};
 			};
 			buildConfigurationList = 34B1B13F30CC476D006B04F2 /* Build configuration list for PBXProject "O.V.E.R. Scooter" */;
-			developmentRegion = en;
+			developmentRegion = fr;
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				en,
+				fr,
 				Base,
 			);
 			mainGroup = 34B1B13B30CC476D006B04F2;
@@ -100,12 +217,20 @@
 			projectRoot = "";
 			targets = (
 				34B1B14330CC476E006B04F2 /* O.V.E.R. Scooter */,
+				34B1B29E30CE84B9006B04F2 /* OVER Scooter LiveExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		34B1B14230CC476E006B04F2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		34B1B29D30CE84B9006B04F2 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +247,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		34B1B29B30CE84B9006B04F2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		34B1B2B430CE84BF006B04F2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 34B1B29E30CE84B9006B04F2 /* OVER Scooter LiveExtension */;
+			targetProxy = 34B1B2B330CE84BF006B04F2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		34B1B14D30CC4775006B04F2 /* Debug */ = {
@@ -252,10 +392,17 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_TEAM = 75BTAGQ27G;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "O.V.E.R. Scooter/Info.plist";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "O.V.E.R. Scooter utilise le Bluetooth pour se connecter à ta trottinette KuKirin et afficher ses informations.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "O.V.E.R. Scooter utilise ta position pour afficher la carte, te guider et enregistrer les trajets que tu lances. Elle reste sur ton iPhone.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "O.V.E.R. Scooter utilise le micro pour dicter ta destination.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "O.V.E.R. Scooter transforme ta voix en texte pour trouver ta destination.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -265,7 +412,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = "fr.iaover.O-V-E-R--Scooter";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -274,7 +421,7 @@
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -284,10 +431,17 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_TEAM = 75BTAGQ27G;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "O.V.E.R. Scooter/Info.plist";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "O.V.E.R. Scooter utilise le Bluetooth pour se connecter à ta trottinette KuKirin et afficher ses informations.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "O.V.E.R. Scooter utilise ta position pour afficher la carte, te guider et enregistrer les trajets que tu lances. Elle reste sur ton iPhone.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "O.V.E.R. Scooter utilise le micro pour dicter ta destination.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "O.V.E.R. Scooter transforme ta voix en texte pour trouver ta destination.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -297,12 +451,72 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = "fr.iaover.O-V-E-R--Scooter";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		34B1B2B830CE84BF006B04F2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 75BTAGQ27G;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "OVER Scooter Live/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "OVER Scooter Live";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.2;
+				PRODUCT_BUNDLE_IDENTIFIER = "fr.iaover.O-V-E-R--Scooter.OVER-Scooter-Live";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		34B1B2B930CE84BF006B04F2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 75BTAGQ27G;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "OVER Scooter Live/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "OVER Scooter Live";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.2;
+				PRODUCT_BUNDLE_IDENTIFIER = "fr.iaover.O-V-E-R--Scooter.OVER-Scooter-Live";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -327,6 +541,15 @@
 			buildConfigurations = (
 				34B1B15030CC4775006B04F2 /* Debug */,
 				34B1B15130CC4775006B04F2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		34B1B2B730CE84BF006B04F2 /* Build configuration list for PBXNativeTarget "OVER Scooter LiveExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				34B1B2B830CE84BF006B04F2 /* Debug */,
+				34B1B2B930CE84BF006B04F2 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
